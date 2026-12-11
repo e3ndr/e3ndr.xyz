@@ -1,5 +1,7 @@
 <script lang="ts">
-	const AUDIO_CHAPTERS = [
+	import BlogArticle, { type AudioChapter } from '$lib/BlogArticle.svelte';
+
+	const AUDIO_CHAPTERS: AudioChapter[] = [
 		{
 			index: 1,
 			start: 0.0,
@@ -559,67 +561,35 @@
 			duration: 20.148
 		}
 	];
-
-	let currentVoiceElement: HTMLElement | null = $state(null);
-
-	function handleTimeUpdate(event: Event) {
-		const time = (event.currentTarget as HTMLAudioElement).currentTime;
-		const chapter = AUDIO_CHAPTERS.find((c) => time >= c.start && time < c.end);
-		if (!chapter) return;
-
-		const foundVoiceElement = document.querySelector(
-			`[data-voice-index="${chapter.index}"]`
-		) as HTMLElement;
-		if (foundVoiceElement == currentVoiceElement) return; // Don't move the blip.
-		currentVoiceElement = foundVoiceElement;
-	}
 </script>
 
-<svelte:head>
-	<title>Beating Small LLMs Into Submission | e3ndr.xyz</title>
-</svelte:head>
+<BlogArticle
+	audioChapters={AUDIO_CHAPTERS}
+	id="2026-09-07"
+	title="Beating Small LLMs Into Submission"
+	subtitle="...or: a state machine and a 27B model that learned to read its own notes."
+	{meme}
+	{content}
+/>
 
-<article class="relative mx-auto max-w-3xl space-y-8 px-4 py-8 text-gray-11">
-	{#if currentVoiceElement}
-		{@const middleY =
-			currentVoiceElement.offsetTop + currentVoiceElement.getBoundingClientRect().height / 2 - 4}
-
-		<div
-			class="absolute top-0 -left-4 h-2 w-2 rounded-full bg-gray-12 transition-transform duration-300 ease-in-out"
-			style:transform="translateY({middleY}px)"
-		></div>
-	{/if}
-
-	<header class="space-y-4">
-		<h1 class="text-4xl font-semibold tracking-tight text-gray-12" data-voice-index="1">
-			Beating Small LLMs Into Submission
-		</h1>
-
-		<p class="text-xl text-gray-10 italic" data-voice-index="2">
-			...or: a state machine and a 27B model that learned to read its own notes.
+{#snippet meme()}
+	<blockquote class="mt-6 border-l-2 border-gray-8 pl-4 text-gray-12">
+		<p data-voice-index="3">&gt; "Mom, can we get a frontier model?"</p>
+		<p data-voice-index="4">&gt; "We already have a frontier model at home."</p>
+		<p data-voice-index="5">
+			&gt; <a
+				href="https://huggingface.co/Qwen/Qwen3.8-27B"
+				target="_blank"
+				rel="noreferrer"
+				class="hover:text-gray-11"
+			>
+				The frontier model at home.
+			</a>
 		</p>
+	</blockquote>
+{/snippet}
 
-		<blockquote class="mt-6 border-l-2 border-gray-8 pl-4 text-gray-12">
-			<p data-voice-index="3">&gt; "Mom, can we get a frontier model?"</p>
-			<p data-voice-index="4">&gt; "We already have a frontier model at home."</p>
-			<p data-voice-index="5">
-				&gt; <a
-					href="https://huggingface.co/Qwen/Qwen3.8-27B"
-					target="_blank"
-					rel="noreferrer"
-					class="hover:text-gray-11"
-				>
-					The frontier model at home.
-				</a>
-			</p>
-		</blockquote>
-
-		<audio class="mt-8" controls ontimeupdate={handleTimeUpdate}>
-			<source src="/blog/2026-09-07/article.mp3" type="audio/mpeg" />
-			Your browser does not support the audio element.
-		</audio>
-	</header>
-
+{#snippet content()}
 	<p data-voice-index="6">Small models suck. Except when they don't.</p>
 
 	<p data-voice-index="7">
@@ -1150,4 +1120,4 @@ WORKING</code
 		apparently, once you give the model enough rules, it can start manufacturing improvements to
 		those rules that make it even harder for the model to be stupid.
 	</p>
-</article>
+{/snippet}
