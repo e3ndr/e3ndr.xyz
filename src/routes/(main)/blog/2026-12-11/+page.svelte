@@ -135,8 +135,8 @@
 
 	<p>
 		With our setup, we were clocking around 200 tokens/s on a single conversation. This was
-		fantastic. Actual throughput varies considerably with context length, concurrency, and inference
-		configuration. Still, the difference was substantial enough that it changed how we approached
+		fantastic. Though actual throughput varies considerably with context length, concurrency, and
+		inference configuration, the difference was substantial enough that it changed how we approached
 		local agent workloads. We were getting more work done in less time, which meant every prompt was
 		cheaper than before. And the best part was that we didn't have to sacrifice accuracy, or so we
 		thought...
@@ -218,7 +218,17 @@
 					</p>
 				</div>
 			</div>
+		</section>
 
+		<div class="flex items-center gap-3 py-2">
+			<div class="h-px flex-1 bg-gray-6"></div>
+			<span class="text-xs font-medium tracking-widest text-gray-10 uppercase"
+				>Context gathering</span
+			>
+			<div class="h-px flex-1 bg-gray-6"></div>
+		</div>
+
+		<section class="space-y-4">
 			<div class="flex justify-end">
 				<div class="max-w-[85%] rounded-2xl rounded-tr-sm border border-gray-6 bg-gray-3 px-4 py-3">
 					<div class="mb-1 text-xs font-semibold text-gray-12">Max</div>
@@ -247,9 +257,14 @@
 
 					<p class="mt-3">
 						Read on the ambiguity: the email itself puts the account with [client] ([person 1] &amp;
-						[person 2], their ads), not an Alex/KLD asset — so I lean "their own account they can't
-						get into," with the 2FA-loop-as-setup issue framing. Not a separate [client]-provided
-						account as far as the text shows.
+						[person 2], their ads), not an <span
+							class="cursor-help underline decoration-dotted underline-offset-4"
+							title="Me, e3ndr">Alex</span
+						>/<span
+							class="cursor-help underline decoration-dotted underline-offset-4"
+							title="Kulik Labs Development, Max's business">KLD</span
+						> asset — so I lean "their own account they can't get into," with the 2FA-loop-as-setup issue
+						framing. Not a separate [client]-provided account as far as the text shows.
 					</p>
 
 					<div class="mt-4 rounded-lg border border-gray-6 bg-gray-3 p-3">
@@ -303,17 +318,7 @@
 					</p>
 				</div>
 			</div>
-		</section>
 
-		<div class="flex items-center gap-3 py-2">
-			<div class="h-px flex-1 bg-gray-6"></div>
-			<span class="text-xs font-medium tracking-widest text-gray-10 uppercase"
-				>Context gathering</span
-			>
-			<div class="h-px flex-1 bg-gray-6"></div>
-		</div>
-
-		<section class="space-y-4">
 			<div class="flex justify-end">
 				<div class="max-w-[85%] rounded-2xl rounded-tr-sm border border-gray-6 bg-gray-3 px-4 py-3">
 					<div class="mb-1 text-xs font-semibold text-gray-12">Max</div>
@@ -356,7 +361,17 @@
 					</p>
 				</div>
 			</div>
+		</section>
 
+		<div class="flex items-center gap-3 py-2">
+			<div class="h-px flex-1 bg-gray-6"></div>
+			<span class="text-xs font-medium tracking-widest text-gray-10 uppercase"
+				>The misunderstanding</span
+			>
+			<div class="h-px flex-1 bg-gray-6"></div>
+		</div>
+
+		<section class="space-y-4">
 			<div class="flex justify-end">
 				<div class="max-w-[85%] rounded-2xl rounded-tr-sm border border-gray-6 bg-gray-3 px-4 py-3">
 					<div class="mb-1 text-xs font-semibold text-gray-12">Max</div>
@@ -388,21 +403,14 @@
 					</p>
 				</div>
 			</div>
-		</section>
 
-		<div class="flex items-center gap-3 py-2">
-			<div class="h-px flex-1 bg-gray-6"></div>
-			<span class="text-xs font-medium tracking-widest text-gray-10 uppercase"
-				>The misunderstanding</span
-			>
-			<div class="h-px flex-1 bg-gray-6"></div>
-		</div>
-
-		<section class="space-y-4">
 			<div class="flex justify-end">
 				<div class="max-w-[85%] rounded-2xl rounded-tr-sm border border-gray-6 bg-gray-3 px-4 py-3">
 					<div class="mb-1 text-xs font-semibold text-gray-12">Max</div>
-					@Alex put her down.
+					@<span
+						class="cursor-help underline decoration-dotted underline-offset-4"
+						title="Me, e3ndr">Alex</span
+					> put her down.
 				</div>
 			</div>
 
@@ -506,10 +514,10 @@
 
 	<p>
 		I think this pretty accurately sums up our time with Inkling. It performed great when setting up
-		the MCP integration (not shown), inspecting individual resources, and handling straightforward
-		edits. But when we asked it to combine those capabilities into a cohesive personal assistant
-		workflow, things started falling apart. I don't think this makes Inkling 2 Mini a bad model.
-		Quite the opposite.
+		the MCP integration (which happened right before the shown conversation sample), inspecting
+		individual resources, and handling straightforward edits. But when we asked it to combine those
+		capabilities into a cohesive personal assistant workflow, things started falling apart. I don't
+		think this makes Inkling 2 Mini a bad model. Quite the opposite.
 	</p>
 
 	<p>
