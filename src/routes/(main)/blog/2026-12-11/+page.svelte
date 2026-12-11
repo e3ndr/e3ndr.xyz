@@ -339,9 +339,11 @@
 
 	<p data-voice-index="13">
 		In January 2026, Zhipu AI released GLM-4.7-Flash. It showcased how capable a relatively small
-		MoE model could be, and set the stage for further experimentation. It could give basic
-		world-knowledge answers, debug crash logs, and handle basic research tasks. It sucked at coding,
-		it couldn't reliably survive a compaction, and often hallucinated, but it <i>worked</i>.
+		MoE (Mixture of Experts) model could be, and set the stage for further experimentation. It could
+		give basic world-knowledge answers, debug crash logs, and handle basic research tasks. It sucked
+		at coding, it couldn't reliably survive a compaction, and often hallucinated, but it <i
+			>worked</i
+		>.
 	</p>
 
 	<p data-voice-index="14">
