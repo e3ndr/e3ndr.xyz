@@ -2,283 +2,283 @@
 	import BlogArticle, { type AudioChapter } from '$lib/BlogArticle.svelte';
 
 	const AUDIO_CHAPTERS: AudioChapter[] = [
-{
-index: 1,
-start: 0.0,
-end: 2.455,
-duration: 2.455
-},
-{
-index: 2,
-start: 2.955,
-end: 5.245,
-duration: 2.29
-},
-{
-index: 5,
-start: 5.745,
-end: 8.273,
-duration: 2.528
-},
-{
-index: 6,
-start: 8.773,
-end: 10.833,
-duration: 2.059
-},
-{
-index: 7,
-start: 11.333,
-end: 13.687,
-duration: 2.354
-},
-{
-index: 8,
-start: 14.187,
-end: 15.469,
-duration: 1.282
-},
-{
-index: 9,
-start: 15.969,
-end: 44.839,
-duration: 28.87
-},
-{
-index: 10,
-start: 45.339,
-end: 65.276,
-duration: 19.937
-},
-{
-index: 11,
-start: 65.776,
-end: 67.333,
-duration: 1.557
-},
-{
-index: 12,
-start: 67.833,
-end: 105.288,
-duration: 37.456
-},
-{
-index: 13,
-start: 105.788,
-end: 131.482,
-duration: 25.694
-},
-{
-index: 14,
-start: 131.982,
-end: 153.851,
-duration: 21.869
-},
-{
-index: 15,
-start: 154.351,
-end: 175.326,
-duration: 20.975
-},
-{
-index: 16,
-start: 175.826,
-end: 192.94,
-duration: 17.114
-},
-{
-index: 17,
-start: 193.44,
-end: 214.584,
-duration: 21.144
-},
-{
-index: 18,
-start: 215.084,
-end: 253.614,
-duration: 38.53
-},
-{
-index: 19,
-start: 254.114,
-end: 255.653,
-duration: 1.539
-},
-{
-index: 20,
-start: 256.153,
-end: 287.223,
-duration: 31.07
-},
-{
-index: 21,
-start: 287.723,
-end: 318.492,
-duration: 30.769
-},
-{
-index: 22,
-start: 318.992,
-end: 349.559,
-duration: 30.567
-},
-{
-index: 23,
-start: 350.059,
-end: 379.587,
-duration: 29.527
-},
-{
-index: 24,
-start: 380.087,
-end: 381.585,
-duration: 1.498
-},
-{
-index: 25,
-start: 382.085,
-end: 399.894,
-duration: 17.809
-},
-{
-index: 26,
-start: 400.394,
-end: 433.583,
-duration: 33.188
-},
-{
-index: 27,
-start: 434.083,
-end: 460.901,
-duration: 26.818
-},
-{
-index: 28,
-start: 461.401,
-end: 497.974,
-duration: 36.574
-},
-{
-index: 29,
-start: 498.474,
-end: 500.625,
-duration: 2.15
-},
-{
-index: 30,
-start: 501.125,
-end: 527.707,
-duration: 26.582
-},
-{
-index: 31,
-start: 528.207,
-end: 531.8,
-duration: 3.593
-},
-{
-index: 32,
-start: 532.3,
-end: 566.405,
-duration: 34.105
-},
-{
-index: 33,
-start: 566.905,
-end: 568.367,
-duration: 1.462
-},
-{
-index: 34,
-start: 568.867,
-end: 571.363,
-duration: 2.497
-},
-{
-index: 35,
-start: 571.863,
-end: 695.439,
-duration: 123.575
-},
-{
-index: 36,
-start: 695.939,
-end: 704.01,
-duration: 8.071
-},
-{
-index: 37,
-start: 704.51,
-end: 749.043,
-duration: 44.533
-},
-{
-index: 38,
-start: 749.543,
-end: 750.912,
-duration: 1.369
-},
-{
-index: 39,
-start: 751.412,
-end: 754.798,
-duration: 3.387
-},
-{
-index: 40,
-start: 755.298,
-end: 793.929,
-duration: 38.631
-},
-{
-index: 41,
-start: 794.429,
-end: 796.477,
-duration: 2.048
-},
-{
-index: 42,
-start: 796.977,
-end: 824.741,
-duration: 27.764
-},
-{
-index: 43,
-start: 825.241,
-end: 848.249,
-duration: 23.009
-},
-{
-index: 44,
-start: 848.749,
-end: 917.483,
-duration: 68.734
-},
-{
-index: 45,
-start: 917.983,
-end: 920.965,
-duration: 2.981
-},
-{
-index: 46,
-start: 921.465,
-end: 948.417,
-duration: 26.952
-},
-{
-index: 47,
-start: 948.917,
-end: 971.488,
-duration: 22.572
-},
-{
-index: 48,
-start: 971.988,
-end: 986.581,
-duration: 14.592
-}
-];
+		{
+			index: 1,
+			start: 0.0,
+			end: 2.455,
+			duration: 2.455
+		},
+		{
+			index: 2,
+			start: 2.955,
+			end: 5.245,
+			duration: 2.29
+		},
+		{
+			index: 5,
+			start: 5.745,
+			end: 8.273,
+			duration: 2.528
+		},
+		{
+			index: 6,
+			start: 8.773,
+			end: 10.833,
+			duration: 2.059
+		},
+		{
+			index: 7,
+			start: 11.333,
+			end: 13.687,
+			duration: 2.354
+		},
+		{
+			index: 8,
+			start: 14.187,
+			end: 15.469,
+			duration: 1.282
+		},
+		{
+			index: 9,
+			start: 15.969,
+			end: 44.839,
+			duration: 28.87
+		},
+		{
+			index: 10,
+			start: 45.339,
+			end: 65.276,
+			duration: 19.937
+		},
+		{
+			index: 11,
+			start: 65.776,
+			end: 67.333,
+			duration: 1.557
+		},
+		{
+			index: 12,
+			start: 67.833,
+			end: 105.288,
+			duration: 37.456
+		},
+		{
+			index: 13,
+			start: 105.788,
+			end: 131.482,
+			duration: 25.694
+		},
+		{
+			index: 14,
+			start: 131.982,
+			end: 153.851,
+			duration: 21.869
+		},
+		{
+			index: 15,
+			start: 154.351,
+			end: 175.326,
+			duration: 20.975
+		},
+		{
+			index: 16,
+			start: 175.826,
+			end: 192.94,
+			duration: 17.114
+		},
+		{
+			index: 17,
+			start: 193.44,
+			end: 214.584,
+			duration: 21.144
+		},
+		{
+			index: 18,
+			start: 215.084,
+			end: 253.614,
+			duration: 38.53
+		},
+		{
+			index: 19,
+			start: 254.114,
+			end: 255.653,
+			duration: 1.539
+		},
+		{
+			index: 20,
+			start: 256.153,
+			end: 287.223,
+			duration: 31.07
+		},
+		{
+			index: 21,
+			start: 287.723,
+			end: 318.492,
+			duration: 30.769
+		},
+		{
+			index: 22,
+			start: 318.992,
+			end: 349.559,
+			duration: 30.567
+		},
+		{
+			index: 23,
+			start: 350.059,
+			end: 379.587,
+			duration: 29.527
+		},
+		{
+			index: 24,
+			start: 380.087,
+			end: 381.585,
+			duration: 1.498
+		},
+		{
+			index: 25,
+			start: 382.085,
+			end: 399.894,
+			duration: 17.809
+		},
+		{
+			index: 26,
+			start: 400.394,
+			end: 433.583,
+			duration: 33.188
+		},
+		{
+			index: 27,
+			start: 434.083,
+			end: 460.901,
+			duration: 26.818
+		},
+		{
+			index: 28,
+			start: 461.401,
+			end: 497.974,
+			duration: 36.574
+		},
+		{
+			index: 29,
+			start: 498.474,
+			end: 500.625,
+			duration: 2.15
+		},
+		{
+			index: 30,
+			start: 501.125,
+			end: 527.707,
+			duration: 26.582
+		},
+		{
+			index: 31,
+			start: 528.207,
+			end: 531.8,
+			duration: 3.593
+		},
+		{
+			index: 32,
+			start: 532.3,
+			end: 566.405,
+			duration: 34.105
+		},
+		{
+			index: 33,
+			start: 566.905,
+			end: 568.367,
+			duration: 1.462
+		},
+		{
+			index: 34,
+			start: 568.867,
+			end: 571.363,
+			duration: 2.497
+		},
+		{
+			index: 35,
+			start: 571.863,
+			end: 695.439,
+			duration: 123.575
+		},
+		{
+			index: 36,
+			start: 695.939,
+			end: 704.01,
+			duration: 8.071
+		},
+		{
+			index: 37,
+			start: 704.51,
+			end: 749.043,
+			duration: 44.533
+		},
+		{
+			index: 38,
+			start: 749.543,
+			end: 750.912,
+			duration: 1.369
+		},
+		{
+			index: 39,
+			start: 751.412,
+			end: 754.798,
+			duration: 3.387
+		},
+		{
+			index: 40,
+			start: 755.298,
+			end: 793.929,
+			duration: 38.631
+		},
+		{
+			index: 41,
+			start: 794.429,
+			end: 796.477,
+			duration: 2.048
+		},
+		{
+			index: 42,
+			start: 796.977,
+			end: 824.741,
+			duration: 27.764
+		},
+		{
+			index: 43,
+			start: 825.241,
+			end: 848.249,
+			duration: 23.009
+		},
+		{
+			index: 44,
+			start: 848.749,
+			end: 917.483,
+			duration: 68.734
+		},
+		{
+			index: 45,
+			start: 917.983,
+			end: 920.965,
+			duration: 2.981
+		},
+		{
+			index: 46,
+			start: 921.465,
+			end: 948.417,
+			duration: 26.952
+		},
+		{
+			index: 47,
+			start: 948.917,
+			end: 971.488,
+			duration: 22.572
+		},
+		{
+			index: 48,
+			start: 971.988,
+			end: 986.581,
+			duration: 14.592
+		}
+	];
 </script>
 
 <BlogArticle
@@ -470,14 +470,20 @@ duration: 14.592
 
 		<section class="space-y-4">
 			<div class="flex justify-end">
-				<div class="max-w-[85%] rounded-2xl rounded-tr-sm border border-gray-6 bg-gray-3 px-4 py-3" data-voice-index="31">
+				<div
+					class="max-w-[85%] rounded-2xl rounded-tr-sm border border-gray-6 bg-gray-3 px-4 py-3"
+					data-voice-index="31"
+				>
 					<div class="mb-1 text-xs font-semibold text-gray-12">Max</div>
 					<p>Could you check again? Zoho is saying that it's live...</p>
 				</div>
 			</div>
 
 			<div class="flex justify-start">
-				<div class="max-w-[95%] rounded-2xl rounded-tl-sm border border-gray-6 bg-gray-2 px-4 py-3" data-voice-index="32">
+				<div
+					class="max-w-[95%] rounded-2xl rounded-tl-sm border border-gray-6 bg-gray-2 px-4 py-3"
+					data-voice-index="32"
+				>
 					<div class="mb-2 text-xs font-semibold text-gray-12">Inkling 2 Mini</div>
 					<p>
 						Checked — yes, it's live. The sidecar spawns and reads: <code
@@ -499,22 +505,28 @@ duration: 14.592
 
 		<div class="flex items-center gap-3 py-2">
 			<div class="h-px flex-1 bg-gray-6"></div>
-			<span class="text-xs font-medium tracking-widest text-gray-10 uppercase"
-				 data-voice-index="33">Context gathering</span
+			<span class="text-xs font-medium tracking-widest text-gray-10 uppercase" data-voice-index="33"
+				>Context gathering</span
 			>
 			<div class="h-px flex-1 bg-gray-6"></div>
 		</div>
 
 		<section class="space-y-4">
 			<div class="flex justify-end">
-				<div class="max-w-[85%] rounded-2xl rounded-tr-sm border border-gray-6 bg-gray-3 px-4 py-3" data-voice-index="34">
+				<div
+					class="max-w-[85%] rounded-2xl rounded-tr-sm border border-gray-6 bg-gray-3 px-4 py-3"
+					data-voice-index="34"
+				>
 					<div class="mb-1 text-xs font-semibold text-gray-12">Max</div>
 					So could you read the e-mail or not?
 				</div>
 			</div>
 
 			<div class="flex justify-start">
-				<div class="max-w-[95%] rounded-2xl rounded-tl-sm border border-gray-6 bg-gray-2 px-4 py-3" data-voice-index="35">
+				<div
+					class="max-w-[95%] rounded-2xl rounded-tl-sm border border-gray-6 bg-gray-2 px-4 py-3"
+					data-voice-index="35"
+				>
 					<div class="mb-2 text-xs font-semibold text-gray-12">Inkling 2 Mini</div>
 					<p>Read it. Here's the situation + a draft for you.</p>
 
@@ -597,7 +609,10 @@ duration: 14.592
 			</div>
 
 			<div class="flex justify-end">
-				<div class="max-w-[85%] rounded-2xl rounded-tr-sm border border-gray-6 bg-gray-3 px-4 py-3" data-voice-index="36">
+				<div
+					class="max-w-[85%] rounded-2xl rounded-tr-sm border border-gray-6 bg-gray-3 px-4 py-3"
+					data-voice-index="36"
+				>
 					<div class="mb-1 text-xs font-semibold text-gray-12">Max</div>
 					Can you read the emails in the [client] folder to get a better feel for the type of work we
 					do. Then write another email. For me.
@@ -605,7 +620,10 @@ duration: 14.592
 			</div>
 
 			<div class="flex justify-start">
-				<div class="max-w-[95%] rounded-2xl rounded-tl-sm border border-gray-6 bg-gray-2 px-4 py-3" data-voice-index="37">
+				<div
+					class="max-w-[95%] rounded-2xl rounded-tl-sm border border-gray-6 bg-gray-2 px-4 py-3"
+					data-voice-index="37"
+				>
 					<div class="mb-2 text-xs font-semibold text-gray-12">Inkling 2 Mini</div>
 					<p>[client] folder — done. [X] messages, one folder, all addressed to you.</p>
 
@@ -642,22 +660,28 @@ duration: 14.592
 
 		<div class="flex items-center gap-3 py-2">
 			<div class="h-px flex-1 bg-gray-6"></div>
-			<span class="text-xs font-medium tracking-widest text-gray-10 uppercase"
-				 data-voice-index="38">The misunderstanding</span
+			<span class="text-xs font-medium tracking-widest text-gray-10 uppercase" data-voice-index="38"
+				>The misunderstanding</span
 			>
 			<div class="h-px flex-1 bg-gray-6"></div>
 		</div>
 
 		<section class="space-y-4">
 			<div class="flex justify-end">
-				<div class="max-w-[85%] rounded-2xl rounded-tr-sm border border-gray-6 bg-gray-3 px-4 py-3" data-voice-index="39">
+				<div
+					class="max-w-[85%] rounded-2xl rounded-tr-sm border border-gray-6 bg-gray-3 px-4 py-3"
+					data-voice-index="39"
+				>
 					<div class="mb-1 text-xs font-semibold text-gray-12">Max</div>
 					I want you to re-write the one above with more of my tone.
 				</div>
 			</div>
 
 			<div class="flex justify-start">
-				<div class="max-w-[95%] rounded-2xl rounded-tl-sm border border-gray-6 bg-gray-2 px-4 py-3" data-voice-index="40">
+				<div
+					class="max-w-[95%] rounded-2xl rounded-tl-sm border border-gray-6 bg-gray-2 px-4 py-3"
+					data-voice-index="40"
+				>
 					<div class="mb-2 text-xs font-semibold text-gray-12">Inkling 2 Mini</div>
 					<p class="text-gray-12 underline">Nah, let me redo it in my voice.</p>
 					<p class="mt-3">
@@ -682,7 +706,10 @@ duration: 14.592
 			</div>
 
 			<div class="flex justify-end">
-				<div class="max-w-[85%] rounded-2xl rounded-tr-sm border border-gray-6 bg-gray-3 px-4 py-3" data-voice-index="41">
+				<div
+					class="max-w-[85%] rounded-2xl rounded-tr-sm border border-gray-6 bg-gray-3 px-4 py-3"
+					data-voice-index="41"
+				>
 					<div class="mb-1 text-xs font-semibold text-gray-12">Max</div>
 					@<span
 						class="cursor-help underline decoration-dotted underline-offset-4"
@@ -692,7 +719,10 @@ duration: 14.592
 			</div>
 
 			<div class="flex justify-start">
-				<div class="max-w-[95%] rounded-2xl rounded-tl-sm border border-gray-6 bg-gray-2 px-4 py-3" data-voice-index="42">
+				<div
+					class="max-w-[95%] rounded-2xl rounded-tl-sm border border-gray-6 bg-gray-2 px-4 py-3"
+					data-voice-index="42"
+				>
 					<div class="mb-2 text-xs font-semibold text-gray-12">Inkling</div>
 					<p>
 						Got it — but "put her down" is a playful line with more than one reading, and I won't
@@ -711,7 +741,10 @@ duration: 14.592
 			</div>
 
 			<div class="flex justify-end">
-				<div class="max-w-[85%] rounded-2xl rounded-tr-sm border border-gray-6 bg-gray-3 px-4 py-3" data-voice-index="43">
+				<div
+					class="max-w-[85%] rounded-2xl rounded-tr-sm border border-gray-6 bg-gray-3 px-4 py-3"
+					data-voice-index="43"
+				>
 					<div class="mb-1 text-xs font-semibold text-gray-12">Max</div>
 					@[agent] Maybe you mis understood. I am having you attempt deep level personal assistant work.
 					Your job when working on or with e-mails with me is to do your best to make them sound like.
@@ -722,7 +755,10 @@ duration: 14.592
 			</div>
 
 			<div class="flex justify-start">
-				<div class="max-w-[95%] rounded-2xl rounded-tl-sm border border-gray-6 bg-gray-2 px-4 py-3" data-voice-index="44">
+				<div
+					class="max-w-[95%] rounded-2xl rounded-tl-sm border border-gray-6 bg-gray-2 px-4 py-3"
+					data-voice-index="44"
+				>
 					<div class="mb-2 text-xs font-semibold text-gray-12">Inkling 2 Mini</div>
 
 					<p>
