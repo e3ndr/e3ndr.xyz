@@ -23,7 +23,7 @@
 		<h2 class="sr-only">Articles</h2>
 
 		<ol class="divide-y divide-gray-4 border-y border-gray-4">
-			{#each ARTICLES as article}
+			{#each ARTICLES.reverse() as article}
 				<li class="py-4 first:pt-5 last:pb-5">
 					<a href={article.slug} class="group block space-y-1">
 						<h3 class="text-xl text-gray-12 group-hover:text-gray-11">{article.name}</h3>
