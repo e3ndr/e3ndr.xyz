@@ -5,6 +5,12 @@
 			short: '...or: a state machine and a 27B model that learned to read its own notes.',
 			slug: '/blog/2026-09-07',
 			date: 'September 7th, 2026'
+		},
+		{
+			name: 'Inkling 2 Mini',
+			short: '... a great contender, with caveats.',
+			slug: '/blog/2026-12-12',
+			date: 'December 12th, 2026'
 		}
 	];
 </script>

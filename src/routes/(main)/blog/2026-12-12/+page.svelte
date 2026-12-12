@@ -283,7 +283,7 @@
 
 <BlogArticle
 	audioChapters={AUDIO_CHAPTERS}
-	id="2026-12-11"
+	id="2026-12-12"
 	title="Inkling 2 Mini, a great contender"
 	subtitle="... and a lesson in useful throughput."
 	{meme}
@@ -309,11 +309,11 @@
 		>
 		and I have been experimenting with various models and trying to squeeze every bit of performance out
 		of them. We started out as
-		<a href="/blog/2026-12-11/hierarchy.png" target="_blank"
+		<a href="/blog/2026-12-12/hierarchy.png" target="_blank"
 			>Manual Labourers / Peasants / Street Merchants</a
 		>, gluing together whatever hardware we could get our hands on. Almost immediately, we graduated
 		to
-		<a href="/blog/2026-12-11/hierarchy.png" target="_blank"
+		<a href="/blog/2026-12-12/hierarchy.png" target="_blank"
 			>Middle Management / Soldiers / Craftsmen</a
 		>. We had dual-RTX 3090 FEs in our setup, totaling 48GB of VRAM.
 	</p>
@@ -361,7 +361,7 @@
 	</p>
 
 	<p data-voice-index="16">
-		By this time, we had graduated to <a href="/blog/2026-12-11/hierarchy.png" target="_blank"
+		By this time, we had graduated to <a href="/blog/2026-12-12/hierarchy.png" target="_blank"
 			>Officers / Officials / Diplomats</a
 		>, with our two RTX 4090s that have been
 		<a href="https://gpulab.net/48gb-info?ref=e3ndr.xyz" target="_blank" rel="noopener noreferrer"
