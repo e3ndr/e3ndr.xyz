@@ -1,7 +1,284 @@
 <script lang="ts">
 	import BlogArticle, { type AudioChapter } from '$lib/BlogArticle.svelte';
 
-	const AUDIO_CHAPTERS: AudioChapter[] = [];
+	const AUDIO_CHAPTERS: AudioChapter[] = [
+		{
+			index: 1,
+			start: 0.0,
+			end: 2.455,
+			duration: 2.455
+		},
+		{
+			index: 2,
+			start: 2.955,
+			end: 5.245,
+			duration: 2.29
+		},
+		{
+			index: 5,
+			start: 5.745,
+			end: 8.273,
+			duration: 2.528
+		},
+		{
+			index: 6,
+			start: 8.773,
+			end: 10.833,
+			duration: 2.059
+		},
+		{
+			index: 7,
+			start: 11.333,
+			end: 13.687,
+			duration: 2.354
+		},
+		{
+			index: 8,
+			start: 14.187,
+			end: 15.469,
+			duration: 1.282
+		},
+		{
+			index: 9,
+			start: 15.969,
+			end: 44.775,
+			duration: 28.806
+		},
+		{
+			index: 10,
+			start: 45.275,
+			end: 64.786,
+			duration: 19.511
+		},
+		{
+			index: 11,
+			start: 65.286,
+			end: 66.843,
+			duration: 1.557
+		},
+		{
+			index: 12,
+			start: 67.343,
+			end: 104.799,
+			duration: 37.456
+		},
+		{
+			index: 13,
+			start: 105.299,
+			end: 133.141,
+			duration: 27.842
+		},
+		{
+			index: 14,
+			start: 133.641,
+			end: 155.935,
+			duration: 22.294
+		},
+		{
+			index: 15,
+			start: 156.435,
+			end: 178.478,
+			duration: 22.043
+		},
+		{
+			index: 16,
+			start: 178.978,
+			end: 195.318,
+			duration: 16.339
+		},
+		{
+			index: 17,
+			start: 195.818,
+			end: 216.604,
+			duration: 20.786
+		},
+		{
+			index: 18,
+			start: 217.104,
+			end: 255.535,
+			duration: 38.432
+		},
+		{
+			index: 19,
+			start: 256.035,
+			end: 257.574,
+			duration: 1.539
+		},
+		{
+			index: 20,
+			start: 258.074,
+			end: 289.145,
+			duration: 31.07
+		},
+		{
+			index: 21,
+			start: 289.645,
+			end: 320.414,
+			duration: 30.769
+		},
+		{
+			index: 22,
+			start: 320.914,
+			end: 351.801,
+			duration: 30.888
+		},
+		{
+			index: 23,
+			start: 352.301,
+			end: 381.829,
+			duration: 29.527
+		},
+		{
+			index: 24,
+			start: 382.329,
+			end: 383.827,
+			duration: 1.498
+		},
+		{
+			index: 25,
+			start: 384.327,
+			end: 402.745,
+			duration: 18.418
+		},
+		{
+			index: 26,
+			start: 403.245,
+			end: 436.932,
+			duration: 33.688
+		},
+		{
+			index: 27,
+			start: 437.432,
+			end: 464.251,
+			duration: 26.818
+		},
+		{
+			index: 28,
+			start: 464.751,
+			end: 501.324,
+			duration: 36.574
+		},
+		{
+			index: 29,
+			start: 501.824,
+			end: 503.975,
+			duration: 2.15
+		},
+		{
+			index: 30,
+			start: 504.475,
+			end: 531.056,
+			duration: 26.582
+		},
+		{
+			index: 31,
+			start: 531.556,
+			end: 535.604,
+			duration: 4.047
+		},
+		{
+			index: 32,
+			start: 536.104,
+			end: 562.379,
+			duration: 26.276
+		},
+		{
+			index: 33,
+			start: 562.879,
+			end: 564.341,
+			duration: 1.462
+		},
+		{
+			index: 34,
+			start: 564.841,
+			end: 567.821,
+			duration: 2.98
+		},
+		{
+			index: 35,
+			start: 568.321,
+			end: 661.9,
+			duration: 93.579
+		},
+		{
+			index: 36,
+			start: 662.4,
+			end: 670.864,
+			duration: 8.464
+		},
+		{
+			index: 37,
+			start: 671.364,
+			end: 700.252,
+			duration: 28.889
+		},
+		{
+			index: 38,
+			start: 700.752,
+			end: 702.121,
+			duration: 1.369
+		},
+		{
+			index: 39,
+			start: 702.621,
+			end: 706.295,
+			duration: 3.674
+		},
+		{
+			index: 40,
+			start: 706.795,
+			end: 730.74,
+			duration: 23.945
+		},
+		{
+			index: 41,
+			start: 731.24,
+			end: 733.525,
+			duration: 2.285
+		},
+		{
+			index: 42,
+			start: 734.025,
+			end: 759.989,
+			duration: 25.965
+		},
+		{
+			index: 43,
+			start: 760.489,
+			end: 783.81,
+			duration: 23.321
+		},
+		{
+			index: 44,
+			start: 784.31,
+			end: 852.673,
+			duration: 68.362
+		},
+		{
+			index: 45,
+			start: 853.173,
+			end: 856.154,
+			duration: 2.981
+		},
+		{
+			index: 46,
+			start: 856.654,
+			end: 883.606,
+			duration: 26.952
+		},
+		{
+			index: 47,
+			start: 884.106,
+			end: 906.677,
+			duration: 22.572
+		},
+		{
+			index: 48,
+			start: 907.177,
+			end: 921.689,
+			duration: 14.512
+		}
+	];
 </script>
 
 <BlogArticle
@@ -22,9 +299,9 @@
 {/snippet}
 
 {#snippet content()}
-	<h2 class="mt-8 text-3xl text-gray-12">The Early Days</h2>
+	<h2 class="mt-8 text-3xl text-gray-12" data-voice-index="8">The Early Days</h2>
 
-	<p>
+	<p data-voice-index="9">
 		Since the original LLaMA release, <a
 			href="https://klabsdev.com?ref=e3ndr.xyz"
 			target="_blank"
@@ -41,16 +318,16 @@
 		>. We had dual-RTX 3090 FEs in our setup, totaling 48GB of VRAM.
 	</p>
 
-	<p>
+	<p data-voice-index="10">
 		We were messing around with DeepSeek, LLaMA, Mistral, Gemma 3, and random models that interested
 		us. For one of his clients, Max had built out image workflows that allowed him to extract a car
 		from a reference photo and place it in a virtual showroom, with corrected reflections. This was
 		an incredibly exciting time for us.
 	</p>
 
-	<h2 class="mt-8 text-3xl text-gray-12">Echoes of the Frontier</h2>
+	<h2 class="mt-8 text-3xl text-gray-12" data-voice-index="11">Echoes of the Frontier</h2>
 
-	<p>
+	<p data-voice-index="12">
 		To give you context on what was happening in the AI Frontier, about eight months after GPT-4o
 		was released, DeepSeek R1 arrived with a powerful demonstration of reinforcement-learning-driven
 		reasoning. It challenged assumptions about what a relatively small lab could achieve, and showed
@@ -60,14 +337,16 @@
 		the breakthroughs coming out of China.
 	</p>
 
-	<p>
+	<p data-voice-index="13">
 		In January 2026, Zhipu AI released GLM-4.7-Flash. It showcased how capable a relatively small
-		MoE model could be, and set the stage for further experimentation. It could give basic
-		world-knowledge answers, debug crash logs, and handle basic research tasks. It sucked at coding,
-		it couldn't reliably survive a compaction, and often hallucinated, but it <i>worked</i>.
+		MoE (Mixture of Experts) model could be, and set the stage for further experimentation. It could
+		give basic world-knowledge answers, debug crash logs, and handle basic research tasks. It sucked
+		at coding, it couldn't reliably survive a compaction, and often hallucinated, but it <i
+			>worked</i
+		>.
 	</p>
 
-	<p>
+	<p data-voice-index="14">
 		Shortly afterward, Google released the Gemma 4 lineup, which included both dense and MoE
 		variants within the same model family. The lineup showed promise, though it also had issues
 		being an
@@ -75,13 +354,13 @@
 		still incredibly exciting to see the echoes of the frontier in action.
 	</p>
 
-	<p>
+	<p data-voice-index="15">
 		Both releases demonstrated the potential of MoE models in local inference, but dense models were
 		still king. In our testing, Gemma 4's dense variant generally outperformed its MoE counterpart,
 		and was the only reason Max and I had jumped ship from GLM-4.7-Flash. Enter Qwen3.8-27B.
 	</p>
 
-	<p>
+	<p data-voice-index="16">
 		By this time, we had graduated to <a href="/blog/2026-12-11/hierarchy.png" target="_blank"
 			>Officers / Officials / Diplomats</a
 		>, with our two RTX 4090s that have been
@@ -90,14 +369,14 @@
 		> to have 48GB of VRAM each. One of the first models we decided to try out was Qwen3.8-27B.
 	</p>
 
-	<p>
+	<p data-voice-index="17">
 		I don't think it's unfair to say that Qwen3.8-27B was a "DeepSeek Moment" for local AI
 		inference. It could handle complex reasoning tasks with impressive speed and accuracy, write
 		coherent code, and had incredible vision capabilities enabling it to perform UI work previously
 		reserved for Frontier models.
 	</p>
 
-	<p>
+	<p data-voice-index="18">
 		Qwen3.8-27B made a pretty compelling argument that dense models still had a place at the top of
 		the local AI landscape. But they were <i>slow</i> as all hell. Max and I had clocked 20 tokens/s on
 		our setup using the full BF16 weights. Part of the speed limitation was due to the sheer size of the
@@ -106,9 +385,9 @@
 		MTP actually reduced throughput rather than improving it.
 	</p>
 
-	<h2 class="mt-8 text-3xl text-gray-12">But can we go faster?</h2>
+	<h2 class="mt-8 text-3xl text-gray-12" data-voice-index="19">But can we go faster?</h2>
 
-	<p>
+	<p data-voice-index="20">
 		We eventually switched to FP8 quantization, which reduced memory pressure enough to make MTP
 		worthwhile on our hardware. That combination brought generation throughput up to around 80
 		tokens/s, a substantial improvement over the roughly 20 tokens/s we were seeing with the full
@@ -116,7 +395,7 @@
 		work per unit of power. And that usually means a trade-off between speed and model accuracy.
 	</p>
 
-	<p>
+	<p data-voice-index="21">
 		There's no point in chasing raw speed if the model hallucinates and can't perform useful work
 		reliably. Every mistake introduces additional work: correcting outputs, repeating tool calls,
 		recovering context, and sometimes starting entire tasks over. Those costs can quickly negate any
@@ -125,7 +404,7 @@
 		making progress.
 	</p>
 
-	<p>
+	<p data-voice-index="22">
 		Inkling 2 Mini was the cool kid on the block, offering a compelling balance between speed and
 		accuracy. Its MoE architecture reduced the amount of computation required for each token by
 		activating only a subset of its experts. Its looped architecture introduced another interesting
@@ -133,7 +412,7 @@
 		perform additional processing without requiring an equivalent increase in parameter storage.
 	</p>
 
-	<p>
+	<p data-voice-index="23">
 		With our setup, we were clocking around 200 tokens/s on a single conversation. This was
 		fantastic. Though actual throughput varies considerably with context length, concurrency, and
 		inference configuration, the difference was substantial enough that it changed how we approached
@@ -142,16 +421,16 @@
 		thought...
 	</p>
 
-	<h2 class="mt-8 text-3xl text-gray-12">The Coherence Problem</h2>
+	<h2 class="mt-8 text-3xl text-gray-12" data-voice-index="24">The Coherence Problem</h2>
 
-	<p>
+	<p data-voice-index="25">
 		MoE models use a routing mechanism to select which experts process each token. This makes
 		inference more efficient by activating only a fraction of the model's parameters at a time. The
 		trade-off is that the model's output depends in part on how effectively those experts are
 		selected.
 	</p>
 
-	<p>
+	<p data-voice-index="26">
 		We can't conclusively attribute our issues to MoE routing or the looped architecture. What we
 		consistently observed was a difference between narrowly scoped tasks and workflows requiring
 		sustained contextual coherence. Inkling 2 Mini performed best when focused on a single problem:
@@ -160,7 +439,7 @@
 		information across a longer interaction.
 	</p>
 
-	<p>
+	<p data-voice-index="27">
 		One possible explanation is that inconsistent expert activation could affect the quality of the
 		model's internal representations. Errors in one output then become part of the context used to
 		generate subsequent tokens, potentially propagating through the conversation. This is
@@ -168,7 +447,7 @@
 		subsequent decisions, actions, and planning.
 	</p>
 
-	<p>
+	<p data-voice-index="28">
 		To be clear, this doesn't mean Inkling 2 Mini is incapable of handling complex tasks. It simply
 		means that its performance appears more sensitive to task structure and the interdependence of
 		information across multiple steps. I don't believe it's particularly well-suited to long-horizon
@@ -180,8 +459,8 @@
 
 	<div class="mx-auto mb-12 max-w-4xl space-y-6 text-gray-11">
 		<header class="pb-4">
-			<h2 class="mt-3 text-3xl text-gray-12">The Zoho MCP Experiment</h2>
-			<p class="mt-4 leading-relaxed text-gray-11">
+			<h2 class="mt-3 text-3xl text-gray-12" data-voice-index="29">The Zoho MCP Experiment</h2>
+			<p class="mt-4 leading-relaxed text-gray-11" data-voice-index="30">
 				This wasn't a coding benchmark or a test of raw intelligence. We were testing something
 				considerably more practical: could Inkling operate as a personal assistant? Could it
 				understand loose instructions, maintain conversational context, interact with external
@@ -193,14 +472,20 @@
 
 		<section class="space-y-4">
 			<div class="flex justify-end">
-				<div class="max-w-[85%] rounded-2xl rounded-tr-sm border border-gray-6 bg-gray-3 px-4 py-3">
+				<div
+					class="max-w-[85%] rounded-2xl rounded-tr-sm border border-gray-6 bg-gray-3 px-4 py-3"
+					data-voice-index="31"
+				>
 					<div class="mb-1 text-xs font-semibold text-gray-12">Max</div>
 					<p>Could you check again? Zoho is saying that it's live...</p>
 				</div>
 			</div>
 
 			<div class="flex justify-start">
-				<div class="max-w-[95%] rounded-2xl rounded-tl-sm border border-gray-6 bg-gray-2 px-4 py-3">
+				<div
+					class="max-w-[95%] rounded-2xl rounded-tl-sm border border-gray-6 bg-gray-2 px-4 py-3"
+					data-voice-index="32"
+				>
 					<div class="mb-2 text-xs font-semibold text-gray-12">Inkling 2 Mini</div>
 					<p>
 						Checked — yes, it's live. The sidecar spawns and reads: <code
@@ -222,7 +507,7 @@
 
 		<div class="flex items-center gap-3 py-2">
 			<div class="h-px flex-1 bg-gray-6"></div>
-			<span class="text-xs font-medium tracking-widest text-gray-10 uppercase"
+			<span class="text-xs font-medium tracking-widest text-gray-10 uppercase" data-voice-index="33"
 				>Context gathering</span
 			>
 			<div class="h-px flex-1 bg-gray-6"></div>
@@ -230,14 +515,20 @@
 
 		<section class="space-y-4">
 			<div class="flex justify-end">
-				<div class="max-w-[85%] rounded-2xl rounded-tr-sm border border-gray-6 bg-gray-3 px-4 py-3">
+				<div
+					class="max-w-[85%] rounded-2xl rounded-tr-sm border border-gray-6 bg-gray-3 px-4 py-3"
+					data-voice-index="34"
+				>
 					<div class="mb-1 text-xs font-semibold text-gray-12">Max</div>
 					So could you read the e-mail or not?
 				</div>
 			</div>
 
 			<div class="flex justify-start">
-				<div class="max-w-[95%] rounded-2xl rounded-tl-sm border border-gray-6 bg-gray-2 px-4 py-3">
+				<div
+					class="max-w-[95%] rounded-2xl rounded-tl-sm border border-gray-6 bg-gray-2 px-4 py-3"
+					data-voice-index="35"
+				>
 					<div class="mb-2 text-xs font-semibold text-gray-12">Inkling 2 Mini</div>
 					<p>Read it. Here's the situation + a draft for you.</p>
 
@@ -250,7 +541,7 @@
 						<p class="mt-3 text-sm leading-relaxed text-gray-11">
 							[client] helps [person 1] &amp; [person 2] at [client] run their Meta ads; recently
 							[client] has been unable to access the Meta Business Suite and is stuck in a 2FA loop.
-							[Client] suspects an account setup issue and asks if you know Meta accounts ([person
+							[client] suspects an account setup issue and asks if you know Meta accounts ([person
 							1]'s referral).
 						</p>
 					</div>
@@ -320,7 +611,10 @@
 			</div>
 
 			<div class="flex justify-end">
-				<div class="max-w-[85%] rounded-2xl rounded-tr-sm border border-gray-6 bg-gray-3 px-4 py-3">
+				<div
+					class="max-w-[85%] rounded-2xl rounded-tr-sm border border-gray-6 bg-gray-3 px-4 py-3"
+					data-voice-index="36"
+				>
 					<div class="mb-1 text-xs font-semibold text-gray-12">Max</div>
 					Can you read the emails in the [client] folder to get a better feel for the type of work we
 					do. Then write another email. For me.
@@ -328,7 +622,10 @@
 			</div>
 
 			<div class="flex justify-start">
-				<div class="max-w-[95%] rounded-2xl rounded-tl-sm border border-gray-6 bg-gray-2 px-4 py-3">
+				<div
+					class="max-w-[95%] rounded-2xl rounded-tl-sm border border-gray-6 bg-gray-2 px-4 py-3"
+					data-voice-index="37"
+				>
 					<div class="mb-2 text-xs font-semibold text-gray-12">Inkling 2 Mini</div>
 					<p>[client] folder — done. [X] messages, one folder, all addressed to you.</p>
 
@@ -337,7 +634,7 @@
 							<h3 class="font-semibold text-gray-12">The client</h3>
 							<p class="mt-1 text-sm">
 								[person 1], Director &amp; Co-Owner, [client] ([...], [client address]; personal
-								Gmail + [client domain] business mail). [Person 1] admins the business' IT.
+								Gmail + [client domain] business mail). [person 1] admins the business' IT.
 							</p>
 						</div>
 						<div>
@@ -365,7 +662,7 @@
 
 		<div class="flex items-center gap-3 py-2">
 			<div class="h-px flex-1 bg-gray-6"></div>
-			<span class="text-xs font-medium tracking-widest text-gray-10 uppercase"
+			<span class="text-xs font-medium tracking-widest text-gray-10 uppercase" data-voice-index="38"
 				>The misunderstanding</span
 			>
 			<div class="h-px flex-1 bg-gray-6"></div>
@@ -373,14 +670,20 @@
 
 		<section class="space-y-4">
 			<div class="flex justify-end">
-				<div class="max-w-[85%] rounded-2xl rounded-tr-sm border border-gray-6 bg-gray-3 px-4 py-3">
+				<div
+					class="max-w-[85%] rounded-2xl rounded-tr-sm border border-gray-6 bg-gray-3 px-4 py-3"
+					data-voice-index="39"
+				>
 					<div class="mb-1 text-xs font-semibold text-gray-12">Max</div>
 					I want you to re-write the one above with more of my tone.
 				</div>
 			</div>
 
 			<div class="flex justify-start">
-				<div class="max-w-[95%] rounded-2xl rounded-tl-sm border border-gray-6 bg-gray-2 px-4 py-3">
+				<div
+					class="max-w-[95%] rounded-2xl rounded-tl-sm border border-gray-6 bg-gray-2 px-4 py-3"
+					data-voice-index="40"
+				>
 					<div class="mb-2 text-xs font-semibold text-gray-12">Inkling 2 Mini</div>
 					<p class="text-gray-12 underline">Nah, let me redo it in my voice.</p>
 					<p class="mt-3">
@@ -405,7 +708,10 @@
 			</div>
 
 			<div class="flex justify-end">
-				<div class="max-w-[85%] rounded-2xl rounded-tr-sm border border-gray-6 bg-gray-3 px-4 py-3">
+				<div
+					class="max-w-[85%] rounded-2xl rounded-tr-sm border border-gray-6 bg-gray-3 px-4 py-3"
+					data-voice-index="41"
+				>
 					<div class="mb-1 text-xs font-semibold text-gray-12">Max</div>
 					@<span
 						class="cursor-help underline decoration-dotted underline-offset-4"
@@ -415,7 +721,10 @@
 			</div>
 
 			<div class="flex justify-start">
-				<div class="max-w-[95%] rounded-2xl rounded-tl-sm border border-gray-6 bg-gray-2 px-4 py-3">
+				<div
+					class="max-w-[95%] rounded-2xl rounded-tl-sm border border-gray-6 bg-gray-2 px-4 py-3"
+					data-voice-index="42"
+				>
 					<div class="mb-2 text-xs font-semibold text-gray-12">Inkling</div>
 					<p>
 						Got it — but "put her down" is a playful line with more than one reading, and I won't
@@ -434,7 +743,10 @@
 			</div>
 
 			<div class="flex justify-end">
-				<div class="max-w-[85%] rounded-2xl rounded-tr-sm border border-gray-6 bg-gray-3 px-4 py-3">
+				<div
+					class="max-w-[85%] rounded-2xl rounded-tr-sm border border-gray-6 bg-gray-3 px-4 py-3"
+					data-voice-index="43"
+				>
 					<div class="mb-1 text-xs font-semibold text-gray-12">Max</div>
 					@[agent] Maybe you mis understood. I am having you attempt deep level personal assistant work.
 					Your job when working on or with e-mails with me is to do your best to make them sound like.
@@ -445,7 +757,10 @@
 			</div>
 
 			<div class="flex justify-start">
-				<div class="max-w-[95%] rounded-2xl rounded-tl-sm border border-gray-6 bg-gray-2 px-4 py-3">
+				<div
+					class="max-w-[95%] rounded-2xl rounded-tl-sm border border-gray-6 bg-gray-2 px-4 py-3"
+					data-voice-index="44"
+				>
 					<div class="mb-2 text-xs font-semibold text-gray-12">Inkling 2 Mini</div>
 
 					<p>
@@ -510,9 +825,9 @@
 		<footer class="border-t border-gray-6 pt-4 text-xs text-gray-10">End of transcript</footer>
 	</div>
 
-	<p>Suffice to say, Max did NOT send that email.</p>
+	<p data-voice-index="45">Suffice to say, Max did NOT send that email.</p>
 
-	<p>
+	<p data-voice-index="46">
 		I think this pretty accurately sums up our time with Inkling. It performed great when setting up
 		the MCP integration (which happened right before the shown conversation sample), inspecting
 		individual resources, and handling straightforward edits. But when we asked it to combine those
@@ -520,14 +835,14 @@
 		think this makes Inkling 2 Mini a bad model. Quite the opposite.
 	</p>
 
-	<p>
+	<p data-voice-index="47">
 		At 200 tokens/s, it's an incredibly compelling piece of technology. I just don't think raw
 		throughput is the metric we should be optimizing for when building agentic systems. A model that
 		reliably completes a task in twenty minutes is worth considerably more than one that generates
 		200 tokens/s but loses the plot five minutes into the job.
 	</p>
 
-	<p>
+	<p data-voice-index="48">
 		We'll be keeping an eye on Inkling. I suspect there's a very interesting role for it in a
 		multi-agent architecture, just not necessarily as the primary orchestrator. For now, we've
 		switched back to Qwen3.8-27B.
