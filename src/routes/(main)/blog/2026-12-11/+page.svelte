@@ -541,7 +541,7 @@
 						<p class="mt-3 text-sm leading-relaxed text-gray-11">
 							[client] helps [person 1] &amp; [person 2] at [client] run their Meta ads; recently
 							[client] has been unable to access the Meta Business Suite and is stuck in a 2FA loop.
-							[Client] suspects an account setup issue and asks if you know Meta accounts ([person
+							[client] suspects an account setup issue and asks if you know Meta accounts ([person
 							1]'s referral).
 						</p>
 					</div>
@@ -634,7 +634,7 @@
 							<h3 class="font-semibold text-gray-12">The client</h3>
 							<p class="mt-1 text-sm">
 								[person 1], Director &amp; Co-Owner, [client] ([...], [client address]; personal
-								Gmail + [client domain] business mail). [Person 1] admins the business' IT.
+								Gmail + [client domain] business mail). [person 1] admins the business' IT.
 							</p>
 						</div>
 						<div>
